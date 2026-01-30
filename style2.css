@@ -1,0 +1,131 @@
+
+.navbar{
+    width:100%;
+    background-color:white;
+    height:90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    box-sizing: border-box;
+   border-top:0.1px solid rgb(218, 216, 216);
+   border-bottom: 0.1px solid rgb(218, 216, 216);
+
+}
+
+.logo{
+    width:110px;
+    align-items: center;
+    
+}
+.logo img{
+height: 80px;
+}
+.search input{
+    padding: 20px 20px 20px 45px;
+    width:600px;
+    font-size: 15px;
+    color: rgb(148, 150, 151);
+    
+}
+.search{
+    position: relative;
+}
+.search i{
+    position:absolute;
+    left: 10px;
+    top:38%;
+    font-size: 20px;
+}
+.profile i{
+    
+    left: 12px;
+    top:40%;
+    font-size: 22px;
+}
+
+.cart i{
+left:12px;
+top:40%;
+font-size:22px ;
+
+}
+.box6{
+    font-size: 20px;
+}
+.box5{
+    font-size:20px;
+}
+.cart{
+    font-size: 20px;
+}
+.profile{
+    font-size: 20px;
+}
+.hero-section{
+    height: 50px;
+    width: 100%;
+    display: flex;
+    flex-wrap: nowrap;
+    gap:10px;
+    justify-content: space-between;
+    gap:14px;
+    overflow-x: auto;
+    white-space: nowrap;
+ 
+}
+.hero-section a{
+    text-decoration: none;
+    font-size: 17px;
+    color:black;
+   display: inline-block;
+  
+  
+  padding: 6px 10px;
+  
+  
+}
+.hero-msg{
+    
+width: 100%;
+background-color:rgb(236, 180, 239);
+padding-bottom: 20px;
+}
+.hero-msg img{
+    height: auto;
+    width:100%;
+    color: transparent;
+    display: block;
+    
+}
+.panel1{
+   margin-top: 10px;
+    height:40px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    align-items: center;
+    background-color: white;
+    color:black;
+    font-size: 12px;
+    font-family:'Courier New', Courier, monospace;
+}
+.panel2{
+    margin-top: 20px;
+    height: 150px;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+footer pr{
+    color: rgb(132, 5, 121);
+
+}
+footer a{
+    text-decoration: none;
+}
+.pipe{
+    color:#000;
+}
+.h4{
+    color: rgb(123, 117, 117);
+}

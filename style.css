@@ -1,0 +1,54 @@
+body {
+    font-family: Arial;
+    background:rgb(26, 136, 199);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.box {
+    background: #ebe6e6;
+    padding: 25px;
+    width: 300px;
+    border-radius: 8px;
+   box-shadow: 0 0 10px rgba(81, 169, 224, 0.1);
+}
+
+h2 {
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.login-btn {
+    background: #4CAF50;
+}
+
+.login-btn:hover {
+    background: #45a049;
+}
+
+.signup-btn {
+    background: #2196F3;
+}
+
+.signup-btn:hover {
+    background: #1e88e5;
+}
+
+p {
+    text-align: center;
+}

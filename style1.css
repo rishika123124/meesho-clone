@@ -1,0 +1,52 @@
+    
+body{
+    background-color: rgb(148, 143, 143);    
+}
+.box{
+    width:24vw;
+    height: 460px;
+    background-color: aliceblue;
+    border-radius: 10px ;
+    box-shadow: 0 0 8px whitesmoke;
+    margin:auto;
+    margin-top: 40px;
+}
+h2{
+     
+     text-align: center;
+     color: black;
+     padding-top: 15px;
+}
+.box input{
+    align-items: center;
+    display: flex;
+    padding: 15px;
+    margin: 10% 19%
+}
+button{
+    width: 85%;
+    display: flex;
+    text-align: center;
+    background-color: rgb(6, 150, 245);
+    
+    padding: 15px;
+    margin: 25px;
+    border: none;
+    cursor: pointer;
+    justify-content: center;
+}
+.signup-btn:hover{
+    background-color: rgb(100, 180, 241);
+}
+p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+
+.box input:hover{
+    box-shadow:  3px 3px 8px 3px blue ;
+}
